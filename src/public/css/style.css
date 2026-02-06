@@ -742,6 +742,19 @@ button {
   }
 }
 
+
+.newsletter {
+  margin: 3rem 1rem;
+  padding: 2rem;
+  border-top: 1px solid #ccc;
+  text-align: center;
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+}
+
 footer {
   font-size: var(--small-font);
   padding: 1em;
