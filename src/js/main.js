@@ -27,3 +27,13 @@ if (form) {
     form.reset();
   });
 }
+
+const registerBtn = document.querySelector("#register-btn");
+
+if (registerBtn) {
+  registerBtn.addEventListener("click", () => {
+  alert("Registration coming soon! 🚀");
+  });
+}
+
+
