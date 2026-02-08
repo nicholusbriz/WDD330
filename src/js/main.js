@@ -14,3 +14,26 @@ window.filterByCategory = async (category) => await categoryManager.filterByCate
 
 // Initialize the page
 categoryManager.initialize();
+
+const form = document.querySelector("#newsletter-form");
+const message = document.querySelector("#newsletter-message");
+
+if (form) {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+
+    message.textContent = "Thanks for subscribing!";
+    message.style.color = "green";
+    form.reset();
+  });
+}
+
+const registerBtn = document.querySelector("#register-btn");
+
+if (registerBtn) {
+  registerBtn.addEventListener("click", () => {
+  alert("Registration coming soon! 🚀");
+  });
+}
+
+

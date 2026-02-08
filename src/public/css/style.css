@@ -742,6 +742,32 @@ button {
   }
 }
 
+.cta-register {
+  text-align: center;
+  padding: 2rem;
+  background-color: #f4f4f4;
+  margin: 2rem 0;
+}
+
+.cta-register button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+
+.newsletter {
+  margin: 3rem 1rem;
+  padding: 2rem;
+  border-top: 1px solid #ccc;
+  text-align: center;
+}
+
+.newsletter input {
+  padding: 0.5rem;
+  margin-right: 0.5rem;
+}
+
 footer {
   font-size: var(--small-font);
   padding: 1em;
